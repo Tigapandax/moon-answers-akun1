@@ -13,7 +13,7 @@ who has ever stared up at it — an entry for the make.fun bounty
 
 > Four billion years of wishes, and not one of you ever wished me a night off.
 
-(77 characters — inside the 1–240 gate.)
+(76 characters — inside the 1–240 gate.)
 
 ## How it works
 
