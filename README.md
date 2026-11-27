@@ -1,8 +1,8 @@
 # moon-answers
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
-[![competition](https://img.shields.io/badge/competition-The%20Moon%20Finally%20Answers%20Back-lightgrey)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
-[![status](https://img.shields.io/badge/status-entry-green)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
+[![make.fun](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1.svg)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
+[![rank](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/Tigapandax/moon-answers-akun1/rank.svg)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
+[![reward](https://make.fun/badge/u-mang-the-moon-finally-answers-back-781a7ec1/Tigapandax/moon-answers-akun1/reward.svg)](https://make.fun/c/u-mang-the-moon-finally-answers-back-781a7ec1)
 
 One line of text, in the voice of the Moon answering back at last to everyone
 who has ever stared up at it — an entry for the make.fun bounty
